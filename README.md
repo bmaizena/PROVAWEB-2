@@ -1,3 +1,3 @@
 # PROVAWEB-2
 
-LINK: <a href="https://bmaizena.github.io/PROVAWEB-2/index.html">
+<a href="https://bmaizena.github.io/PROVAWEB-2/index.html" target="_blank" rel="external">Link</a>
