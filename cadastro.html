@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cadastro - SuperFilmes</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <header aria-label="Cabeçalho da página" id="headerCad">
+      <h1>SuperFilmes</h1>
+      <p>Sente-se e faça seu cadastro</p>
+      <nav>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="index.html#catalogo">Catálogo</a></li>
+          <li><a href="cadastro.html">Cadastro</a></li>
+          <li><a href="https://wa.me/5513991225846" target="_blank">Contato</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <section style="width: 100%; text-align: center;">
+        <h2>Crie sua conta no SuperFilmes</h2>
+        <p>Preencha os campos abaixo para se cadastrar e aproveitar nosso catálogo completo!</p>
+
+        <form class="form-cadastro" method="post">
+          <div class="form-group">
+            <label for="nome">Nome completo:</label>
+            <input type="text" id="nome" name="nome" placeholder="Digite seu nome completo" required>
+          </div>
+
+          <div class="form-group">
+            <label for="email">E-mail:</label>
+            <input type="email" id="email" name="email" placeholder="exemplo@email.com" required>
+          </div>
+
+          <div class="form-group">
+            <label for="senha">Senha:</label>
+            <input type="password" id="senha" name="senha" placeholder="Crie uma senha" required>
+          </div>
+
+          <div class="form-group">
+            <label for="confirmar">Confirmar senha:</label>
+            <input type="password" id="confirmar" name="confirmar" placeholder="Repita a senha" required>
+          </div>
+
+          <div class="form-group">
+            <label for="plano">Plano:</label>
+            <select id="plano" name="plano" required>
+              <option value="">Selecione um plano</option>
+              <option value="basico">Básico</option>
+              <option value="premium">Premium</option>
+              <option value="familia">Família</option>
+            </select>
+          </div>
+
+          
+        </form>
+        <button type="submit" class="botao">Cadastrar</button> <!-- COLOQUEI O BOTAO FORA DO FORM PARA PODER MOSTAR O SCRIPT -->
+      </section>
+    </main>
+
+    <footer>
+      <p>Site criado por DanSallesse - &copy; 2025</p>
+    </footer>
+  </div>
+</body>
+</html>
+
+<script src="script.js"></script>
